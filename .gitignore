@@ -1,0 +1,8 @@
+/dataset
+.venv
+/models
+/model
+/vectorizer
+/library/models
+*/__pycache__
+/__pycache__
